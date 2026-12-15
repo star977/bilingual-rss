@@ -1,0 +1,1482 @@
+{
+  "0024ceabfb13bcc939a28b80": {
+    "provider": "google",
+    "translated": "十二个月内的三个LLM拐点"
+  },
+  "0034f252cbdce40129ce3db2": {
+    "provider": "google",
+    "translated": "谷歌的人工智能代理真的花了 916 美元构建了一个操作系统吗？"
+  },
+  "0042ddaff7ec875f2a11d440": {
+    "provider": "google",
+    "translated": "有一段时间了！伙计，当我有一份为公司写论文的全职工作时，为时事通讯写论文要困难得多。首先是三件事：截至上个月，我现在住在纽约！让我…"
+  },
+  "01534cc352e86224ce8b2175": {
+    "provider": "google",
+    "translated": "另外：黄瓜视觉！"
+  },
+  "01cee5bcebde89276eab34a1": {
+    "provider": "google",
+    "translated": "我受邀在 NeurIPS 2026 的机器学习新技术研讨会上发表演讲。"
+  },
+  "0313bcd49aa725221d06f225": {
+    "provider": "google",
+    "translated": "LLM，可以用英语和项目 ID 进行交流，并无需检索或工具即可提出建议。"
+  },
+  "0434c3c0f7f8351b4efd9a8a": {
+    "provider": "google",
+    "translated": "“它们应该死了”：雪虫如何在冰冻温度下生存"
+  },
+  "04c3a1f33355ca3e7544c226": {
+    "provider": "google",
+    "translated": "评估指标、如何构建评估数据集、评估方法以及对多个基准的审查。"
+  },
+  "04df60575ef64ceb68336951": {
+    "provider": "google",
+    "translated": "关闭你的大脑是没有意义的"
+  },
+  "054f959a50a5d503e0e914ba": {
+    "provider": "google",
+    "translated": "自从大约三年前我上一篇关于“Transformer Family”的文章以来，已经提出了许多新的 Transformer 架构改进。在这里，我对 2020 年的帖子进行了重大重构和丰富——重组……"
+  },
+  "06abe9bda123c5f8b8877861": {
+    "provider": "google",
+    "translated": "战术决策游戏可以加速数学吗？"
+  },
+  "072dabc67b2640c3b6eeb084": {
+    "provider": "google",
+    "translated": "RSI的人为因素"
+  },
+  "092356432d4ec633d4c22cfd": {
+    "provider": "google",
+    "translated": "程序员逻辑额外学分"
+  },
+  "097c932d99e8d6f3fa603ba1": {
+    "provider": "google",
+    "translated": "众所周知，神经网络是过度参数化的，并且通常可以轻松地拟合训练损失接近于零的数据，并且在测试数据集上具有良好的泛化性能。虽然所有这些参数都已初始化......"
+  },
+  "0983fe1f075936689f18fe75": {
+    "provider": "google",
+    "translated": "TL;DR 优秀的开发人员对代理开发的谨慎态度来自于他们知道构建与生产中的工作不同。我很惊讶有这么多优秀的开发人员犹豫是否要全力以赴......"
+  },
+  "09f753d8f0a55c2a86e1b4ad": {
+    "provider": "google",
+    "translated": "RNN、CNN、Transformers 和校准的可视化指南，以及有关准确性和效率的动手实验"
+  },
+  "09f7620f5a4907789ada1d7a": {
+    "provider": "google",
+    "translated": "2026 年 8 月 13 日上午 9 点至中午 12 点（CDT）/晚上 10 点至上午 12 点（新加坡标准时间）。与战术决策游戏的创建者 John Schmitt 合作的实时战术决策游戏。 TDG 是为美国海军陆战队开发的一种加速专业知识培训格式。施密特…"
+  },
+  "0cc3d17470107062dd48c10b": {
+    "provider": "google",
+    "translated": "进口AI 473：美国的超级智能战略；老鼠头骨中的人类大脑；和机器解释学"
+  },
+  "0cccef14d4fca51fa8530ea0": {
+    "provider": "google",
+    "translated": "Ladybird 的第一个 alpha 版本"
+  },
+  "0d1e23709187b6a5165c5832": {
+    "provider": "google",
+    "translated": "书评"
+  },
+  "0d28b48f03739e5e349f83c4": {
+    "provider": "google",
+    "translated": "[更新于 2023-01-24：添加一小部分关于蒸馏。] 大型变压器模型是当今的主流，为各种任务创建 SoTA 结果。它们功能强大，但训练和使用成本非常昂贵。这…"
+  },
+  "0d589b4f5141d66dd0c15307": {
+    "provider": "google",
+    "translated": "军队应该如何作战？"
+  },
+  "0e75ad0f5392fd4c2fad0ad6": {
+    "provider": "google",
+    "translated": "引导人工智能超越自动化"
+  },
+  "0e82eeec3850a9b4ee68adca": {
+    "provider": "google",
+    "translated": "我们第一份针对付费订阅者的开放模型经济研究报告。"
+  },
+  "0fd45f968f229e4766a17533": {
+    "provider": "google",
+    "translated": "我最不喜欢的软件工程例子"
+  },
+  "1046a06b675c65e920728b62": {
+    "provider": "google",
+    "translated": "基于我从亚马逊的榜样和导师那里学到的东西"
+  },
+  "115550bd6eb60e49c70b27ee": {
+    "provider": "google",
+    "translated": "美国和中国的LLM如何相互促进"
+  },
+  "116b1ecab5ef874e53c0ae1a": {
+    "provider": "google",
+    "translated": "蛋白质折叠专家想与数学家交谈"
+  },
+  "128d053464526ac7e99e6f4d": {
+    "provider": "google",
+    "translated": "几周前，我在人工智能工程师代码峰会上发表了主题演讲，其核心思想是，在过去的十二年中，LLM和编码代理的能力出现了三个重要的拐点……"
+  },
+  "1333b72ccb13b618f4cb9d13": {
+    "provider": "google",
+    "translated": "对LLM的对抗性攻击"
+  },
+  "13be282694cb30911de8bfdd": {
+    "provider": "google",
+    "translated": "看看循环深度、隐藏的思想链以及循环变压器块的最新研究"
+  },
+  "13e91f821e36f01ccaf20345": {
+    "provider": "google",
+    "translated": "基准测试是如何构建的、它们存在的错误以及应该改变的热门观点。"
+  },
+  "148f479ee9455837ee6b546d": {
+    "provider": "google",
+    "translated": "如何与人工智能合作和复合"
+  },
+  "1569ad4ad83efe11187b8190": {
+    "provider": "google",
+    "translated": "网络安全和人工智能安全社区之间的中间立场"
+  },
+  "15cf4a3786e4e89fde2fc69a": {
+    "provider": "google",
+    "translated": "There's a new release of Logic for Programmers !这个版本 0.15 是第一个真正的候选版本。我需要做一些小的修改，但所有内容都已输入并进行了编辑和校对。除非…"
+  },
+  "16292c3509e46bf374e7ead4": {
+    "provider": "google",
+    "translated": "建造护城河是享受商业乐趣与日复一日、长年累月吃玻璃的区别。这就是护城河的实际建造方式。"
+  },
+  "1653aaec56f026561bfdb343": {
+    "provider": "google",
+    "translated": "被遗忘的可爱城市公式"
+  },
+  "1d60dd95fbc16d3273e47131": {
+    "provider": "google",
+    "translated": "新帖子：谓词逻辑速成班"
+  },
+  "1ea8592cb82ae2605d8b7f6c": {
+    "provider": "google",
+    "translated": "隐性知识、公司大脑和人工智能"
+  },
+  "1f1be0cd309dedaab4e82dfd": {
+    "provider": "google",
+    "translated": "罗杰·威廉姆斯谈组织转型和思维工具的使用"
+  },
+  "1f31da6faafb50a6caf6dc75": {
+    "provider": "google",
+    "translated": "导入AI 483：谷歌的自我修复数据中心；自主电气工程；人工智能和科学方法"
+  },
+  "1fb41ffd0ccb7556208e6fd4": {
+    "provider": "google",
+    "translated": "数据契约是描述数据集内容和保证的一种方式。 Simon Harrer 和 Arif Wider 详细描述了它们是什么以及如何使用它们。他们通过处理……将 API 设计的实践应用到数据中。"
+  },
+  "212d1f2340db7a8e6f399cb9": {
+    "provider": "google",
+    "translated": "什么时候可以忽视需求？"
+  },
+  "220bfd827fb8fa622268945a": {
+    "provider": "google",
+    "translated": "文本分类的语言模型：从词袋到 Jev"
+  },
+  "2297374bd832bf311ec40ec2": {
+    "provider": "google",
+    "translated": "[特别感谢 Ian Kivlichan 提供的许多有用的指导（例如 100 多年的 Nature 论文“Vox populi”）和良好的反馈。 🙏 ] 高质量的数据是现代数据深度学习模型训练的燃料。大多数…"
+  },
+  "239ea9c7fe0352905ac43a31": {
+    "provider": "google",
+    "translated": "我将于 11 月 30 日在布鲁克林 Web Workers 进行闪电演讲！如果您在该地区，请过来看看。如果您不在该地区（就像世界上 99.90% 的地区一样），您可以阅读此新闻通讯。正如你可能..."
+  },
+  "23ca3332074f27848bd7a982": {
+    "provider": "google",
+    "translated": "另外，还有罗宾·斯隆 (Robin Sloan) 的现场活动！"
+  },
+  "23ea4e6b9de2b29c336c330c": {
+    "provider": "google",
+    "translated": "大型变压器模型推理优化"
+  },
+  "2533c727cb6b99dced3e19f6": {
+    "provider": "google",
+    "translated": "数据产品平台导航器"
+  },
+  "261de59fe5d6a3f2cf4359f3": {
+    "provider": "google",
+    "translated": "美国公开重量级比赛回来了！"
+  },
+  "263235ff664645e588a4ff2f": {
+    "provider": "google",
+    "translated": "看看《四季》创始人伊萨多尔·夏普 (Isadore Sharp) 如何学会应对人类已知的最具周期性行业之一的衰退。"
+  },
+  "2689ea1a5ec02f37d97c0a09": {
+    "provider": "google",
+    "translated": "您能否提取公司环境中人类的隐性知识并使其增强专业知识？简短的回答是肯定的，尽管不是您所期望的方式。"
+  },
+  "26eb0c1253c195186ca555a6": {
+    "provider": "google",
+    "translated": "LLM如何学习低、中、高强度推理模式"
+  },
+  "288321858c1cef47c4e95215": {
+    "provider": "google",
+    "translated": "开放权重、意识形态和承认权衡。"
+  },
+  "29027733d21b4e0659a0d2c3": {
+    "provider": "google",
+    "translated": "标记一些数据，调整 LLM 评估者，并针对每次更改运行评估工具。"
+  },
+  "29646575193b02ba55ed2791": {
+    "provider": "google",
+    "translated": "思考高质量的人类数据"
+  },
+  "299596be8848ccadeb92261c": {
+    "provider": "google",
+    "translated": "今天我想起了大公司的人工智能采用率呈下降趋势，这是阿波罗全球管理公司于 2025 年 9 月制作的图表，该图表似乎显示美国企业人工智能采用率放缓，基于……"
+  },
+  "29dc8aa0aa00f8d077ea2a9d": {
+    "provider": "google",
+    "translated": "当强化学习（RL）代理利用奖励函数中的缺陷或模糊性来获得高额奖励时，就会发生奖励黑客行为，而没有真正学习或完成预期任务。奖励黑客..."
+  },
+  "2a2a440edf825bf0b419419e": {
+    "provider": "google",
+    "translated": "LLM 支持的自主代理"
+  },
+  "2a795a51b49ec6ed6c7a3f09": {
+    "provider": "google",
+    "translated": "LLM作为法官不会拯救产品——修复你的流程才会拯救产品"
+  },
+  "2b3eadf5bf651b58da8a7d70": {
+    "provider": "google",
+    "translated": "数据不足的学习第 3 部分：数据生成"
+  },
+  "2b941cb31a21a398a4333790": {
+    "provider": "google",
+    "translated": "我发现的唯一一个案例是，首席执行官可以在不真正关心客户的情况下建立业务……并取得胜利。"
+  },
+  "2bcfa0d47d0c8b2fc6c0073d": {
+    "provider": "google",
+    "translated": "在过去的几年里，关于LLM和生成式人工智能的机器学习/人工智能偏见的报道经常被病毒式传播。我发现关于偏见的讨论很有趣的一件事是LLM的反应有多么不同……"
+  },
+  "2cee9e1bd6f677c9ed561393": {
+    "provider": "google",
+    "translated": "我理解 LLM 架构的工作流程"
+  },
+  "2d787619a9f1bb913a15aa2e": {
+    "provider": "google",
+    "translated": "2026 年 9 月 1 日：会员价格上涨"
+  },
+  "2dac019f4ef1cb39f5745c6b": {
+    "provider": "google",
+    "translated": "长视野代理可以自动执行需要数天或数周才能完成的复杂任务，并涉及与人员和外部系统的多次交换。在此期间，许多事情可能会出错，包括进程崩溃......"
+  },
+  "2dba3a30882d879769b18474": {
+    "provider": "google",
+    "translated": "12 次评估的经验教训：它们的缺陷所在以及衡量什么"
+  },
+  "2e93a09b3a674f1517c66115": {
+    "provider": "google",
+    "translated": "今年早些时候，我研究了几个人工智能生成的 TLA+ 规范，我注意到的一件事是它们都在某个地方使用了“spine”这个词。然后我看到一些非 TLA+ 公共项目也使用了“spine”，并得到了……"
+  },
+  "2fd59f58d97ccf971ec98040": {
+    "provider": "google",
+    "translated": "马库斯·博格 (Marcus Borg) 讲述了一项实验，该实验旨在调查健康代码对于代理的审查是否更便宜。在典型的不健康拉取请求 (CodeHealth 2.8) 和典型的健康拉取请求 (9.7) 之间，加起来高达 22% 到 35%……"
+  },
+  "30b4157ace32799e236f2a08": {
+    "provider": "google",
+    "translated": "传统建筑在拉合尔依然生机勃勃。卡米尔·汗·穆塔兹 (Kamil Khan Mumtaz) 最伟大作品的图片文章。"
+  },
+  "322fda80dd274e82dea6dd2e": {
+    "provider": "google",
+    "translated": "雪蝇在杀死大多数其他生命的温度下仍然存活和活跃。为此，他们从整个动物界招募了防冻策略。帖子“他们应该死了”：雪虫如何生存......"
+  },
+  "3323c13f4f3249df70ea56a7": {
+    "provider": "google",
+    "translated": "长期代理和持久执行"
+  },
+  "351e5d14246de4fae6a22e1a": {
+    "provider": "google",
+    "translated": "共产主义杀死了苏联"
+  },
+  "36ca842baac784931b87ac8a": {
+    "provider": "google",
+    "translated": "软件没有理由再慢了"
+  },
+  "373852f03b088bc234cdacdc": {
+    "provider": "google",
+    "translated": "人工分析 v5 和基准测试者的困境"
+  },
+  "38f41375137e054777e7eb0e": {
+    "provider": "google",
+    "translated": "编码剂作为常规技术"
+  },
+  "395f2db160deedce52cdef12": {
+    "provider": "google",
+    "translated": "护城河是如何建造的"
+  },
+  "3a4c1bdf19b98ef41e1ffdc9": {
+    "provider": "google",
+    "translated": "神经正切核背后的一些数学知识"
+  },
+  "3a83f5e9d4a2f3efa4ff249f": {
+    "provider": "google",
+    "translated": "导入AI 474：柏拉图式思维空间；太空中的 TPU；芝浦启动外部 RSI 循环"
+  },
+  "3add0b9baa73872877c1cf87": {
+    "provider": "google",
+    "translated": "代理测试流程、LLM 基准测试以及加拉帕戈斯岛代理编码的其他说明"
+  },
+  "3bc6800d6062cdf1ec8b5254": {
+    "provider": "google",
+    "translated": "我对开放模型和网络风险的看法是否错误？"
+  },
+  "3c4a26e882e8da6c90cfc3fd": {
+    "provider": "google",
+    "translated": "2025 年回顾"
+  },
+  "3c7eff219686771d544bb391": {
+    "provider": "google",
+    "translated": "史蒂夫·鲍尔默是一位被低估的首席执行官"
+  },
+  "3cb5b98c9a8b997055e41a4f": {
+    "provider": "google",
+    "translated": "它只普遍可用了大约 48 小时，但很快人们就发现 OpenAI 的新 GPT-6.3 Astra 最令人印象深刻的功能之一是它在 2D 和 3D 动画和建模方面的天赋。"
+  },
+  "3e4690229c52de9e712408ba": {
+    "provider": "google",
+    "translated": "杰克·沃特林对《未来的武器》的评论。"
+  },
+  "3f386a4f2ce7ccefb86b6cb7": {
+    "provider": "google",
+    "translated": "大帐篷还是小帐篷人工智能安全运动？"
+  },
+  "408d90fc8d1a63bffdb3ecd4": {
+    "provider": "google",
+    "translated": "从 Gemma 4 到 DeepSeek V4，新的开放权重LLM如何降低长期背景成本"
+  },
+  "415fefe45c9b2d949bbcd7c0": {
+    "provider": "google",
+    "translated": "是什么造就了一个好的领导者？优秀的领导者会做什么？还有突击队、士兵和警察的领导。"
+  },
+  "433abd9bbdd542c558056fd0": {
+    "provider": "google",
+    "translated": "我们不要忽视人工智能治理的艰辛工作"
+  },
+  "44161471408400835788ab8f": {
+    "provider": "google",
+    "translated": "了解评估的方法、问题和生态系统"
+  },
+  "452b2667c3ee01e2369f9abd": {
+    "provider": "google",
+    "translated": "Mohammed AlQuraishi 经历了结构生物学领域的人工智能启示录。他分享了他对可解释性、前沿以及在这个新世界中从事科学研究意味着什么的想法。蛋白质折叠专家后......"
+  },
+  "46fecac130f72da4b5f0ded2": {
+    "provider": "google",
+    "translated": "假设削弱了属性"
+  },
+  "48df09dd98fb4e2d2b42c76a": {
+    "provider": "google",
+    "translated": "所以我说本周没有合适的时事通讯，因为我正在布达佩斯准备一个会议。 But I still got a thing for y’all.我想在《程序员逻辑》中涵盖很多有趣的主题……"
+  },
+  "49334fab08c0d3ea318ad240": {
+    "provider": "google",
+    "translated": "咨询作为人工智能对知识工作影响的测试案例"
+  },
+  "4b0a2c4ca6cf4d11bfd28b43": {
+    "provider": "google",
+    "translated": "进口AI 481：AI分包商；人工智能湿实验室；以及开发过程中的诡计"
+  },
+  "4ceb5453569e9a75c365aebe": {
+    "provider": "google",
+    "translated": "FTC 在谷歌反垄断调查中犯了什么错"
+  },
+  "4dfd4d4c4cef48e96dab6ef1": {
+    "provider": "google",
+    "translated": "从头开始构建推理模型：完整的视频课程"
+  },
+  "4e87d3a4005e6c9ebaa4b07c": {
+    "provider": "google",
+    "translated": "片段：11 月 20 日"
+  },
+  "4e9c6aeb2470095232a442fe": {
+    "provider": "google",
+    "translated": "Cohere 今天早上发布了他们新的 Transcribe 2 系列语音转文本模型 - 两种模型，一种全尺寸和一种“纳米”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮助我构建了一个 Web 应用程序......"
+  },
+  "4ed833575a59f7d91df892d3": {
+    "provider": "google",
+    "translated": "我的笔记本电脑上的 Qwen 3.8 27B 也可以解释模型重量"
+  },
+  "4f4aa6e561fcf1f682f538a5": {
+    "provider": "google",
+    "translated": "没有 Jensen 的开源人工智能"
+  },
+  "51d94ace7145fbd904632973": {
+    "provider": "google",
+    "translated": "我还活着"
+  },
+  "52fd1b311c2d77315a049b99": {
+    "provider": "google",
+    "translated": "与克劳德一起找到神秘蜂鸣声的来源"
+  },
+  "539c94b8d5839e0fa6f7913e": {
+    "provider": "google",
+    "translated": "确定性模拟测试"
+  },
+  "53cf91bf658ea0c75e4c4c19": {
+    "provider": "google",
+    "translated": "在本地编码工具中使用开放权重模型作为 Claude 代码和 Codex 订阅的替代方案"
+  },
+  "54b28b7262dadcf180d7fec3": {
+    "provider": "google",
+    "translated": "最早的超市冷漠且缺乏人情味。这就是他们的美德。"
+  },
+  "5571e0fb89f5a2a61ec1d41a": {
+    "provider": "google",
+    "translated": "过去几周的大部分时间我都在度假，喜欢探索日本的花园。当我凝视着色彩缤纷的日本枫树时，我关注着黄仁勋和……的传奇故事。"
+  },
+  "5595b26869b988e577140145": {
+    "provider": "google",
+    "translated": "我预计会取得快速进展，但不会实现一般超级智能"
+  },
+  "565286593b0d0d8dee753c5f": {
+    "provider": "google",
+    "translated": "你在哪些方面超出了 LLM 的能力？"
+  },
+  "57f66309812bc7e6c948e221": {
+    "provider": "google",
+    "translated": "使用LLM保护源代码"
+  },
+  "580a7e019fc7893488d20761": {
+    "provider": "google",
+    "translated": "缩放定律是深度学习中最关键的实证发现之一。观察的形式很简单：随着我们扩大模型大小 $N$、数据集大小 $D$ 并计算……，训练损失 $L$ 可预测地减少。"
+  },
+  "58afcf6f917349c4fb2d5474": {
+    "provider": "google",
+    "translated": "我们为何思考"
+  },
+  "58b23361e14b1a94546b2166": {
+    "provider": "google",
+    "translated": "来自两个案例研究的早期证据"
+  },
+  "5a8c567a8b5afd82944e0aa1": {
+    "provider": "google",
+    "translated": "过去几个月我花了很多时间做一些事情。"
+  },
+  "5ad07eb636d8d219c06925f6": {
+    "provider": "google",
+    "translated": "我的方法和我的疯狂。"
+  },
+  "5d06ea188ea7e97f7bd52748": {
+    "provider": "google",
+    "translated": "沙盒目标、影响任务难度的输入、工具和评分器。"
+  },
+  "5d0b9774beb785c01e624d95": {
+    "provider": "google",
+    "translated": "应用科学方法，通过评估驱动的开发进行构建，并监控人工智能输出。"
+  },
+  "5d3e4a8997d4201ae7aea32b": {
+    "provider": "google",
+    "translated": "如果我们可以采用战术决策游戏（一种加速专业知识培训方法）并将其应用于数学等科目会怎么样？"
+  },
+  "5e02c6371abbafa1f062585c": {
+    "provider": "google",
+    "translated": "我们之前注意到，虽然通过让编码代理使用有效的测试技术比以往任何时候都更容易达到特定的质量标准，但软件质量似乎越来越差，这表明无论......"
+  },
+  "5fe26cc2bbf71c1b65dfd89e": {
+    "provider": "google",
+    "translated": "2011年至2012年，联邦贸易委员会调查了对谷歌采取反垄断行动的可能性。联邦贸易委员会决定结束调查，在 Politico 发布之前，公众对发生的事情知之甚少……"
+  },
+  "6068732c16e6a84f6b4e03da": {
+    "provider": "google",
+    "translated": "48 分钟的视频演练，介绍令牌采样、水印检测和删除"
+  },
+  "60bf93e123fbc48b26f8697f": {
+    "provider": "google",
+    "translated": "从 MHA 和 GQA 到 MLA、稀疏注意力和混合架构"
+  },
+  "60f13e86a6d908f6ba17b6a9": {
+    "provider": "google",
+    "translated": "今年发表的著名LLM研究论文的精选综述"
+  },
+  "6339c46bb63c231e9280494c": {
+    "provider": "google",
+    "translated": "您现在可以聆听 Commoncog 案例"
+  },
+  "63757d337d78af7365113806": {
+    "provider": "google",
+    "translated": "婴儿半身像正在带回正经的人。"
+  },
+  "63a89a9e881fe03b798d74fb": {
+    "provider": "google",
+    "translated": "支撑安全辩论的未明确的分歧"
+  },
+  "640c0edc8249692715bc523a": {
+    "provider": "google",
+    "translated": "用于视频生成的扩散模型"
+  },
+  "64e5c340bd46995617c93cdb": {
+    "provider": "google",
+    "translated": "除非你认识合适的人，否则几乎不可能知道一种药物是否有效。"
+  },
+  "655ecc784d6027705d389702": {
+    "provider": "google",
+    "translated": "GPT-6 Astra、环形变压器和隐藏推理"
+  },
+  "659a088d4b37c000c6c814e1": {
+    "provider": "google",
+    "translated": "播客 #19"
+  },
+  "6607007ee2281ea33148a627": {
+    "provider": "google",
+    "translated": "人工智能作为常规技术对失控事件的看法"
+  },
+  "671851932e77fd72ff890426": {
+    "provider": "google",
+    "translated": "AI 工程师 2026 - 使用LLM保护源代码"
+  },
+  "68877533312a13beb0441264": {
+    "provider": "google",
+    "translated": "王丹从四川和阳光地带学到的教训。"
+  },
+  "6a6a77e9a7c24e34016e655a": {
+    "provider": "google",
+    "translated": "每年的这个时候，11 月 Thoughtworks 技术雷达都会出现。我的同事们再次全面审视了我们团队在该领域使用的技术，并总结了……"
+  },
+  "6aba3b5aecbc6b6bf67ea5e3": {
+    "provider": "google",
+    "translated": "给机器学习新手的建议"
+  },
+  "6af3fe2e245b0918a7ed0ff4": {
+    "provider": "google",
+    "translated": "LLM研究论文：2026 年列表（1 月至 5 月）"
+  },
+  "6b3deb41d2a179223e425b6f": {
+    "provider": "google",
+    "translated": "月亮的事由谁决定？"
+  },
+  "6c19d6ce9506cb3e71d9a73b": {
+    "provider": "google",
+    "translated": "两项重大突破使数学物理学的一个休眠领域重新焕发活力。现在，研究人员正在努力跟上步伐，不断重塑他们的工作方式。后人工智能到来量子场论......"
+  },
+  "6cb8ea776e5e473bed86edf3": {
+    "provider": "google",
+    "translated": "大约八年前，我正在玩一款 Codenames 游戏，游戏状态是这样的：如果我们在回合中没有正确猜出所有剩余的单词，我们的团队几乎肯定会失败。从给出的线索来看……"
+  },
+  "6d67dcd55737026eff774acc": {
+    "provider": "google",
+    "translated": "随意性行为的终结"
+  },
+  "6d6e15a42d848cd9c9ff415a": {
+    "provider": "google",
+    "translated": "构建网络安全评估的模式"
+  },
+  "6d76588298dec36068316392": {
+    "provider": "google",
+    "translated": "如果您始终提供比竞争对手更好的服务，您可以建立什么样的竞争优势？一些案例的综合。"
+  },
+  "6f023fae98862f4551163f9d": {
+    "provider": "google",
+    "translated": "Import AI 477：我告诉国际货币基金组织奇点已经开始"
+  },
+  "6f23a2a07bf101b18de62e86": {
+    "provider": "google",
+    "translated": "这是关于数据不足的学习的第 3 部分（上一篇：第 1 部分和第 2 部分）。让我们考虑两种生成训练用合成数据的方法。增强数据。给定一组现有的训练......"
+  },
+  "6f2a28276ae53fa3edf55978": {
+    "provider": "google",
+    "translated": "代码驱动的 AI 插图比专用图像模型中的图像更有用"
+  },
+  "6f72de056174824ac2bf54e9": {
+    "provider": "google",
+    "translated": "导入 AI 478：对齐数学；程序台； Mirendil 展示了 RSI 的含义"
+  },
+  "705e3f49b1d4967abfc1decb": {
+    "provider": "google",
+    "translated": "Bliki：LLM语音"
+  },
+  "714db9072496f74b8cdff355": {
+    "provider": "google",
+    "translated": "使用 Astra 测试/验证技术的有效性"
+  },
+  "71bb08501de80e93d0ea0fe1": {
+    "provider": "google",
+    "translated": "特别感谢约翰·舒尔曼（John Schulman）对这篇文章提供了许多非常有价值的反馈和直接编辑。测试时间计算（Graves et al. 2016、Ling, et al. 2017、Cobbe et al. 2021）和思想链（CoT）（Wei et..."
+  },
+  "74659d873d47a3f9a2de86d3": {
+    "provider": "google",
+    "translated": "为什么人工智能没有、将来也不会取代软件工程师"
+  },
+  "777a62127a37f2e2cc5fc45d": {
+    "provider": "google",
+    "translated": "我们还剩下什么工作要做？"
+  },
+  "7833d314a154774802e66eac": {
+    "provider": "google",
+    "translated": "Vim 让你控制，VSCode 让你消费"
+  },
+  "7881502a77cbcdaf78447c98": {
+    "provider": "google",
+    "translated": "批评者和支持者都看错了地方"
+  },
+  "7893e2cd5af8bb80d087fffe": {
+    "provider": "google",
+    "translated": "自今年年初以来，Michael Malis（pgrust 的）一直向我展示他所做的有趣的事情，并说我们应该对我们构建的软件更加雄心勃勃 1 可以理解的是，存在很多怀疑......"
+  },
+  "789d4d4c836bbfbbfbcc6233": {
+    "provider": "google",
+    "translated": "美国人口普查局和“超级情报”"
+  },
+  "79e1636c5e742e96fe76be95": {
+    "provider": "google",
+    "translated": "有时，当我阅读一篇文章时，我越来越感觉自己正在阅读LLM的成果。我不一定能定义为什么，尽管有一些常见的说明（不是破折号，而是承重......"
+  },
+  "7a84a2082ef6802d78b80de9": {
+    "provider": "google",
+    "translated": "你认为我们什么时候能在月球上拥有机器人？"
+  },
+  "7c333ff0339cbbd4bbfbb63f": {
+    "provider": "google",
+    "translated": "以LLM（大语言模型）作为核心控制器构建代理是一个很酷的概念。 AutoGPT、GPT-Engineer 和 BabyAGI 等几个概念验证演示都是鼓舞人心的示例。的潜力……"
+  },
+  "7c5abc9bd2a31f30cd531b50": {
+    "provider": "google",
+    "translated": "Commoncog 将于 2026 年 9 月 1 日提高会员价格。如果您想锁定旧价格，您应该在此之前注册。"
+  },
+  "7d4127e00bb2dc62087ed4e2": {
+    "provider": "google",
+    "translated": "这周很短，因为我在书籍和会议准备方面远远落后。上周，一位 LinkedIn 有影响力的人写了一篇关于数学与编程无关的文章，所以我恶意地写了一篇反驳文章，说数学是多么必要……"
+  },
+  "7d7298e42be254456832dc5f": {
+    "provider": "google",
+    "translated": "控制LLM的推理工作"
+  },
+  "7d736058445c91259ccc371c": {
+    "provider": "google",
+    "translated": "编码剂的成分"
+  },
+  "7dc75ffb56aecf67ed5ba55c": {
+    "provider": "google",
+    "translated": "我们的房子有一个箱子室，里面装满了我们上次搬家时还没有拆开的箱子。几周前，那个房间里的某个东西开始间歇性地发出蜂鸣声。蜂鸣声间隔得足够远，以至于站在……"
+  },
+  "7edf69e0728fed34245e16b3": {
+    "provider": "google",
+    "translated": "开放式LLM的春天之梦：2026 年 1 月至 2 月的 10 个架构"
+  },
+  "80d0708c8b17fd85c0967d36": {
+    "provider": "google",
+    "translated": "进口AI 470：对机器没有权利；使用 SPADE 自动生成环境；并使用 Hawkeye 构建更好的 GPU 内核"
+  },
+  "814ea0b25de8f451f38e6b70": {
+    "provider": "google",
+    "translated": "形式方法剧场"
+  },
+  "81d0d9bd391c159458bdd871": {
+    "provider": "google",
+    "translated": "基准末日"
+  },
+  "82cbc5dd8e1241049c4e1de0": {
+    "provider": "google",
+    "translated": "了解事物比了解事物更便宜"
+  },
+  "83c42c6a88b1cd236c2fefd7": {
+    "provider": "google",
+    "translated": "AI 工程师 2025 - 使用 LLM 技术改进 RecSys 和搜索"
+  },
+  "83e6bb8daf29362325be7522": {
+    "provider": "google",
+    "translated": "超市的发明"
+  },
+  "83f5247d721e5f1d6b0ba04f": {
+    "provider": "google",
+    "translated": "CRUX 隆重推出，这是一个用于评估人工智能在漫长而混乱的任务上的新项目"
+  },
+  "8512df418d81fc1fe3ec7391": {
+    "provider": "google",
+    "translated": "向 Works in Progress 提交书评。"
+  },
+  "86986931d7f361dfb1a0b8a3": {
+    "provider": "google",
+    "translated": "自去年 11 月以来，我一直在大量使用人工智能，整个过程是一次有趣的经历。特工会做一些事情，如果是人类做的，你会立即解雇他们。当然，我的反应是表现得好像……"
+  },
+  "870cc9e14f0c4e3ec2cde7cd": {
+    "provider": "google",
+    "translated": "当我们在专业领域（例如任何相当大的组织的运营）中使用LLM时，会有很多专业词汇。这些词语和特殊含义对于LLM来说是陌生的，因为……"
+  },
+  "87458d50c3bc5c7a8e8d63d1": {
+    "provider": "google",
+    "translated": "服务优势是反定位护城河"
+  },
+  "87574796bc35cf073b22d4d9": {
+    "provider": "google",
+    "translated": "人工智能代理还无法进行开放式人工智能研究"
+  },
+  "875cc5cb3c1582df6ad8b2ae": {
+    "provider": "google",
+    "translated": "人工智能的存在风险概率（仍然）太不可靠，无法为政策提供信息"
+  },
+  "8765015c2376bfa689a7def1": {
+    "provider": "google",
+    "translated": "人工智能行业如何低估人类的情感、组织和贡献。"
+  },
+  "878a70f68367640823687271": {
+    "provider": "google",
+    "translated": "虫盲"
+  },
+  "892c5415288baf18ee303713": {
+    "provider": "google",
+    "translated": "在不认识任何单词的情况下，你的代号能有多好？"
+  },
+  "8ccabbe03dbacd9a9d531e54": {
+    "provider": "google",
+    "translated": "片段：11 月 10 日"
+  },
+  "8e7ef5acad3d59ef0166b148": {
+    "provider": "google",
+    "translated": "用于理解新的开放权重模型版本的以学习为导向的工作流程"
+  },
+  "8fcee143aa825aba51ddbeb1": {
+    "provider": "google",
+    "translated": "构建您的幻灯片模板"
+  },
+  "8fd28d1b879fd16e3e948ca6": {
+    "provider": "google",
+    "translated": "埃马纽埃尔·马克龙的悲剧"
+  },
+  "924bc3783d5f07cc9f76b2a9": {
+    "provider": "google",
+    "translated": "我们会给机器人月球吗？"
+  },
+  "926aaf2b57722a83e0e7b7e9": {
+    "provider": "google",
+    "translated": "当我们在 8 月 1 日查看代理使用测试/验证技术的情况时，我们发现，当被要求使用某种技术或库时，GPT-5.6 Sol 通常会执行您可能称之为各种技术的讽刺漫画的做法……"
+  },
+  "92759d7931536353ecf6c17c": {
+    "provider": "google",
+    "translated": "斩首。是时候重建了。"
+  },
+  "93d0d3596e327786405235ea": {
+    "provider": "google",
+    "translated": "Ladybird 是一个雄心勃勃的项目：一个 2026 年的新浏览器，它自己实现了大多数关键组件 - HTML 解析、CSS 引擎、布局、JavaScript，甚至 WebAssembly。它仍然使用一些..."
+  },
+  "946f1ce15fe1378041b20cdb": {
+    "provider": "google",
+    "translated": "导入AI 479：太空战争；低延迟任务与LLM；精灵4"
+  },
+  "94d40fa84a1fb4dab516652c": {
+    "provider": "google",
+    "translated": "生物技术对冲基金的优势"
+  },
+  "95e8d8d959737a4612146f8e": {
+    "provider": "google",
+    "translated": "片段：10 月 21 日"
+  },
+  "963ef9f26d414d4d849767ee": {
+    "provider": "google",
+    "translated": "提示工程，也称为上下文提示，是指如何与 LLM 进行通信以引导其行为以获得所需结果而不更新模型权重的方法。它是一门经验科学……"
+  },
+  "96a8e4c439c5e9965c26b155": {
+    "provider": "google",
+    "translated": "2026 年春季 10 个开放式LLM版本的汇总和比较"
+  },
+  "97a6a4a46e32a347e7f39c95": {
+    "provider": "google",
+    "translated": "播客：Kimi K3.1 Pro、新的网络现实和 Muse 思考"
+  },
+  "9826958694dcb2b2045b13ce": {
+    "provider": "google",
+    "translated": "弗洛里安·布兰德 (Florian Brand) 和内森·兰伯特 (Nathan Lambert) 现在每月为 Interconnects 播客一次。"
+  },
+  "9843a23b0e8520fcd7b731f3": {
+    "provider": "google",
+    "translated": "使用本地编码代理"
+  },
+  "98954fd8c259351eac91243c": {
+    "provider": "google",
+    "translated": "变形金刚家族2.0版"
+  },
+  "98d9264e766855a6bc63db69": {
+    "provider": "google",
+    "translated": "2025 年初，我开始看到人们在使用LLM 1 时关闭了他们的大脑。他们会让LLM采取行动（总结文本、编写一些代码等），并假设它有效 2 。这一般不..."
+  },
+  "9a320fd62779bb9f6b6e2369": {
+    "provider": "google",
+    "translated": "LLM 如何表示代币头寸背后的方法"
+  },
+  "9b5ad12f56420eac47d7aa22": {
+    "provider": "google",
+    "translated": "这是有效的 JSON: { \"a\" : 1 , \"b\" : 2 , \"c\" : 3 } 这是无效的 JSON: { \"a\" : 1 , \"b\" : 2 , \"c\" : 3 , } 区别在于最后一个逗号。 JSON 语法指定逗号可以分隔...的两个成员"
+  },
+  "9be16223ec8f6ab43dd1cd3f": {
+    "provider": "google",
+    "translated": "作为一家企业，您如何应对技术或其他方面的颠覆？来自案例研究集合的一些模式。"
+  },
+  "9ccd0fde4b9cebae03edf628": {
+    "provider": "google",
+    "translated": "Bliki：生成的术语表"
+  },
+  "9d4f48f9bee65dda8f9e279f": {
+    "provider": "google",
+    "translated": "导入AI 471：为什么抱脸让我担心；太空采矿；人工智能的五只眼睛"
+  },
+  "9d9bab34f11c6fa0830c989e": {
+    "provider": "google",
+    "translated": "使用 Service Worker 和 Pyodide 在浏览器中运行完整的服务器端 Datasette Python 应用程序"
+  },
+  "9da46822ac0393fade5ae3e1": {
+    "provider": "google",
+    "translated": "对基准行业和缺失内容的一种回顾。"
+  },
+  "9dd255620bd041e393e56e58": {
+    "provider": "google",
+    "translated": "卓越的领导力：一些品质、行为和风格"
+  },
+  "9f470ebbc98177558bb4ae44": {
+    "provider": "google",
+    "translated": "当软件遇到硬件时，工程原理基本保持不变，但合理的默认值经常发生变化。 Kuldeep Singh 介绍了我们对大型电池供电传感器 IoT 群进行现代化改造的经验。我们的…"
+  },
+  "a0003e5e4c754021d7be7aaa": {
+    "provider": "google",
+    "translated": "编码代理如何使用工具、内存和存储库上下文使LLM在实践中更好地工作"
+  },
+  "a063dc236373497095fd03d5": {
+    "provider": "google",
+    "translated": "对于机器来说，“夜晚”是什么？"
+  },
+  "a0dc234d9f126cde65c0233c": {
+    "provider": "google",
+    "translated": "许多采用数据网格和数据产品的组织面临着共同的挑战。他们的任务可能是从头开始构建数据产品和数据网格的自助服务平台，或者他们可能拥有现有的……"
+  },
+  "a283a6bba32d8b38cbfff9a5": {
+    "provider": "google",
+    "translated": "用于通过 Cohere Transcribe 2 运行实时转录的 Web 应用程序"
+  },
+  "a2960c5c0386118dcb41c67b": {
+    "provider": "google",
+    "translated": "导入 AI 475：群体扩展；谷歌 DeepMind 生物学水印；和人工智能科学经济"
+  },
+  "a321573b3bda44a54bd118d8": {
+    "provider": "google",
+    "translated": "了解现代LLM中的位置嵌入"
+  },
+  "a3c0c1fee2402fd98eb41219": {
+    "provider": "google",
+    "translated": "人工智能雪崩继续席卷数学"
+  },
+  "a41a8e2b2934ccdfd489fe6c": {
+    "provider": "google",
+    "translated": "反对补充剂"
+  },
+  "a4696af89206675b7593cbc5": {
+    "provider": "google",
+    "translated": "昨天的热门论文是 Rikiya Takehi、Jayden Teoh、Alex Zhang 和 Omar Khattab 撰写的《权重空间编程的火花：LLM可以原生读写神经网络权重》。这篇论文（好吧，作者分类为……"
+  },
+  "a48f1faf22e19c0994357902": {
+    "provider": "google",
+    "translated": "我之前写过关于 2025 年 11 月如何成为编码代理的拐点 - Opus 4.5 和 GPT-5.1 跨越了一个临界点，这意味着它们各自的编码代理每天都变得可靠......"
+  },
+  "a4d425b01d2215b8708060b6": {
+    "provider": "google",
+    "translated": "互联网正在摧毁电影、音乐、书籍和电视。更糟糕的还在后头。"
+  },
+  "a4e48a111186387c9e270e09": {
+    "provider": "google",
+    "translated": "过去几年，扩散模型在图像合成方面表现出了强大的成果。现在，研究界开始致力于一项更艰巨的任务——使用它来生成视频。任务本身是……的超集。"
+  },
+  "a505011b152eecce6b15fd7b": {
+    "provider": "google",
+    "translated": "科学不是一系列的幸运事故"
+  },
+  "a568d1a4481d36779f332ea4": {
+    "provider": "google",
+    "translated": "递归自我完善（RSI）的概念可以追溯到 I. J. Good (1965)，他将“超级智能机器”定义为在所有智力活动中都可以超越人类并设计得更好的系统……"
+  },
+  "a5cc9b52383ec07b5a30b97c": {
+    "provider": "google",
+    "translated": "导入AI 484：半自主AI研究；谷歌的细胞LLM；和一封写给人工智能的情书"
+  },
+  "a7328e708c5597e9184a4769": {
+    "provider": "google",
+    "translated": "利用工程进行自我提升"
+  },
+  "a7822ba4eabda0a4dc3b7ae6": {
+    "provider": "google",
+    "translated": "独立评估的重要性"
+  },
+  "a8faa9fa21dd0c8b250d9844": {
+    "provider": "google",
+    "translated": "你怎么认为？"
+  },
+  "a94e01bb8374adad7e9bf7f0": {
+    "provider": "google",
+    "translated": "关于由罗杰·威廉姆斯 (Roger Williams) 主持的关于 Eliyahu Goldratt 的思维工具的一系列仅限会员的研讨会的一些笔记。"
+  },
+  "a96ef574ce2ba8d6ff767abe": {
+    "provider": "google",
+    "translated": "评估长上下文问答系统"
+  },
+  "a97773c58e0a083555eabdbe": {
+    "provider": "google",
+    "translated": "我最近关于训练后和开放模型状态的演讲"
+  },
+  "a9921611fa0970d55aea3aba": {
+    "provider": "google",
+    "translated": "在某些测试比其他测试更强时，我将 STRONG => WEAK 定义为“任何通过 STRONG 测试的系统也保证通过 WEAK”。这使用逻辑蕴涵运算符，定义为 P => Q = !P || （P&&Q）…"
+  },
+  "aade01e3389dd6f0f8c0ceb6": {
+    "provider": "google",
+    "translated": "宣布 STABL：社会转型和人工智能瓶颈实验室"
+  },
+  "aba0f44f071df63d049c581e": {
+    "provider": "google",
+    "translated": "新论文：人工智能代理评估的新兴趋势"
+  },
+  "abb1047ef654833a22424b1d": {
+    "provider": "google",
+    "translated": "投机行为如何通过伪量化进行洗钱"
+  },
+  "abca9544837d5208d794e1de": {
+    "provider": "google",
+    "translated": "谨慎缩放法则"
+  },
+  "abd899ad832c714f3c484e6c": {
+    "provider": "google",
+    "translated": "罗马爱情"
+  },
+  "ad047889a1200d49fc01c756": {
+    "provider": "google",
+    "translated": "随着人工智能实验室证明了大量的 C 代码并改变了我们所知的数学，形式化方法突然变得非常热门。现在代理可以处理形式化中最困难的部分，每个人都在尝试......"
+  },
+  "aeb66de7f666ba0663386686": {
+    "provider": "google",
+    "translated": "将您的 slop PR 描述隐藏在 <details><summary> 后面"
+  },
+  "af63004fbb094a53d2b92323": {
+    "provider": "google",
+    "translated": "Gergely Orosz 对那些参加他明确的“无人工智能”征文比赛并使用人工智能的人感到沮丧。他接着说：当我开始怀疑某个我不认识的人的某些部分是人工智能时：我怎么知道有多少……"
+  },
+  "b0556ba110a42038309ed310": {
+    "provider": "google",
+    "translated": "代理使用测试/验证技术的情况如何？"
+  },
+  "b22149bb7ae7e6fa3262aa7a": {
+    "provider": "google",
+    "translated": "Lenny 的播客：编码已经解决了——现在我们该怎么办？"
+  },
+  "b235e121042b0ff81d2fd60b": {
+    "provider": "google",
+    "translated": "网络风险话语被打破"
+  },
+  "b27960aaba3dcefe5e4f442c": {
+    "provider": "google",
+    "translated": "dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库"
+  },
+  "b2b6609ca9dda44de4fbbe37": {
+    "provider": "google",
+    "translated": "对人工智能的反应中缺失的象限"
+  },
+  "b34c9c1ab2fc712f3869cb96": {
+    "provider": "google",
+    "translated": "上周，在包括 PHP2Shell 和长期存在的 GitLab 漏洞在内的一系列关键漏洞披露后，创造了“黑色十月”一词，标志着人工智能模型的网络风险开始......"
+  },
+  "b3b10fca01f2280ae9d235f8": {
+    "provider": "google",
+    "translated": "科学方法会出现吗？"
+  },
+  "b57811708b8e610327181d5a": {
+    "provider": "google",
+    "translated": "Recsys 和搜索正在通过语义 ID、数据增强和统一基础模型与LLM融合。"
+  },
+  "b58c9c03c54a44ae912fb33d": {
+    "provider": "google",
+    "translated": "“我们应该对我们构建的软件更加雄心勃勃”"
+  },
+  "b5c3157eb3108aac6b6c322e": {
+    "provider": "google",
+    "translated": "导入 AI 472：DeepMind 的作弊数学代理；民粹主义人工智能政策；深思熟虑的理论是一个守夜人"
+  },
+  "b67937da9677eb0d712bf3a9": {
+    "provider": "google",
+    "translated": "现代LLM注意力变体的视觉指南"
+  },
+  "b7cc7042dd6fa623195a6ac4": {
+    "provider": "google",
+    "translated": "你好 Python 3.15，再见 3.10，现在我可以使用 3.11"
+  },
+  "b7f745da5f0aa0952e2f46fa": {
+    "provider": "google",
+    "translated": "LLM渴望脊柱"
+  },
+  "b8913db5f6fb249c24853ba8": {
+    "provider": "google",
+    "translated": "我最新的氛围编码游戏实验是一款命令与征服风格的 RTS（实时策略）游戏，名为 Battle Drones（在这里玩）。与我之前的实验不同，这个实验实际上玩起来很有趣。我有点……"
+  },
+  "b97c4f999de2beb9e1f41832": {
+    "provider": "google",
+    "translated": "Python 3.15 来了！这是今年由 3.14 和 3.15 发布经理 Hugo van Kemenade 策划的 Python 3.15 新增功能的基本指南。作为构建适用于所有受支持的开源软件的人……"
+  },
+  "b99c32cf5e4703b9f7aeb4de": {
+    "provider": "google",
+    "translated": "片段：10 月 28 日"
+  },
+  "b9a3f7df8f6e634728d3b975": {
+    "provider": "google",
+    "translated": "这是健康和事业进步的多事之年，同时也腾出了时间旅行和反思。"
+  },
+  "b9ddf86e414d48bf092d1bb2": {
+    "provider": "google",
+    "translated": "Ed Zitron 的人工智能预测记录"
+  },
+  "ba55d847c0d2b3f23b905b48": {
+    "provider": "google",
+    "translated": "最新的开放工件 (#26)：New DeepSeek Today！、Thinking Machines 领先，并在开放模型的监管不确定性中最终获得 Qwen 4"
+  },
+  "bae5af94673a455ba8629c0f": {
+    "provider": "google",
+    "translated": "我很好奇我所见过的被最广泛引用的人工智能怀疑论者（Ed Zitron）的预测效果如何，所以我研究了他的预测是如何实现的。透露一下我自己的偏见，我从来没有特别强烈的……"
+  },
+  "bb20d56de6f8db737a0c1ed5": {
+    "provider": "google",
+    "translated": "LLM 架构的最新发展：KV 共享、mHC 和压缩注意力"
+  },
+  "bb3ae13c5198ccaf0bd7bd18": {
+    "provider": "google",
+    "translated": "导入AI 482：华为内核基准测试；机载无人机检测；以及国家实验室的人工智能科学基准"
+  },
+  "bb6ba988a4f3ff21dfd85cf3": {
+    "provider": "google",
+    "translated": "使用 Python 和 PyTorch 进行超过 11 小时的关于评估、推理时间缩放、强化学习和蒸馏的编码视频。"
+  },
+  "bc0039cc98510e3d5bd5d624": {
+    "provider": "google",
+    "translated": "今天的开放模式经济有多大？"
+  },
+  "bc20c76f1f9ac56e94c7a9ac": {
+    "provider": "google",
+    "translated": "除了人工智能之外，还有什么可以追溯到过去呢？"
+  },
+  "bc24b28358c2aa7d8f7c5760": {
+    "provider": "google",
+    "translated": "这位将结束法国经济停滞的人如何确保了这一点。"
+  },
+  "bc4807342f9013c42f24b683": {
+    "provider": "google",
+    "translated": "糟糕的基准测试和评估：高级 SWE-Bench、餐巾纸数学和冬季轮胎"
+  },
+  "bc68edf47fdd3943b64b765a": {
+    "provider": "google",
+    "translated": "安德烈·卡帕蒂 (Andrej Karpathy) 认为人们对LLM能力的看法差距越来越大。公众大多没有与这些系统进行互动。当他们这样做时，它看起来就像一个呆板的聊天机器人。大多数专业人士..."
+  },
+  "bc7aa4d7498319202676afa6": {
+    "provider": "google",
+    "translated": "程序员的逻辑已经完成"
+  },
+  "bc7ab455147dfc3eb6ce76f1": {
+    "provider": "google",
+    "translated": "NeurIPS 2026 主题演讲 - Evals：冰山的其余部分和探索的地平线"
+  },
+  "bcbb3db4ef47b7f0a88edcad": {
+    "provider": "google",
+    "translated": "塞缪尔·休斯 (Samuel Hughes) 评论凯尔·哈珀 (Kyle Harper) 的《从羞耻到罪恶》"
+  },
+  "bcc6b4f5be679b4428c7d9e6": {
+    "provider": "google",
+    "translated": "只需三个简单步骤即可进行产品评估"
+  },
+  "bdc4c884d27f5316f12eb31b": {
+    "provider": "google",
+    "translated": "创建您自己的自定义播客源并随时随地收听 Commoncog 案例。"
+  },
+  "be2006b9bf76e48253cc37b2": {
+    "provider": "google",
+    "translated": "构建幻灯片模板从三个基本选择开始——颜色、字体和布局。 Sumeet Gayathri Moghe 涵盖了色彩理论的基础知识以及如何构建可重复使用的调色板、版式的要点……"
+  },
+  "bf65c80f4a78d5eb63efacfb": {
+    "provider": "google",
+    "translated": "前几天，我看到一条病毒推文，说人们在谈论LLM如何导致缓慢、臃肿的代码，一旦他们用超级优化的汇编语言重写所有内容，他们就会吃掉乌鸦。我们还没到那个地步……"
+  },
+  "c055e453a4bade9723ec55b4": {
+    "provider": "google",
+    "translated": "如何应对颠覆性变革"
+  },
+  "c06d367d248131cc2ac7f0a2": {
+    "provider": "google",
+    "translated": "研究议程和行动计划"
+  },
+  "c12d18cb14903dee09ccc655": {
+    "provider": "google",
+    "translated": "强化学习中的奖励黑客行为"
+  },
+  "c18de1b4d8aa8ff25c0b3fe6": {
+    "provider": "google",
+    "translated": "ChatGPT 的推出极大地加速了大型语言模型在现实世界中的使用。我们（包括我在 OpenAI 的团队，向他们致敬）投入了大量的精力来构建默认的安全行为……"
+  },
+  "c1b496db7e47886ee4919a93": {
+    "provider": "google",
+    "translated": "分享我们从 Glasswing 项目中学到的知识。"
+  },
+  "c1c9998fe02d566a6abf338d": {
+    "provider": "google",
+    "translated": "十月氛围游戏开发的拐点"
+  },
+  "c29b3e9d6892a380736af9ad": {
+    "provider": "google",
+    "translated": "人工智能编码助手时代的自动化测试是有问题的：当人工智能代理同时编写生产和测试代码时，开发人员可能会失去自动化测试防止功能错误的保证......"
+  },
+  "c4460988695f0d8daed7888c": {
+    "provider": "google",
+    "translated": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽"
+  },
+  "c49db5d036522baa39dade3e": {
+    "provider": "google",
+    "translated": "卡米洛·西特 (Camillo Sitte) 打造美丽城市的蓝图吸引了全世界的想象力，但在二十世纪却陷入了默默无闻。以下是他的五项原则。"
+  },
+  "c51457694ac386b34c2c8e2b": {
+    "provider": "google",
+    "translated": "克劳德如何为人工智能生成的文本添加水印"
+  },
+  "c810ae406d9d3e71342f07c0": {
+    "provider": "google",
+    "translated": "另外：石英危机根本与石英无关。对于那些想要更好地理解人工智能可能带来的颠覆的人来说，这是一项有意义的练习。"
+  },
+  "c8340aa5d37bf9bf89eb58db": {
+    "provider": "google",
+    "translated": "宣布推出关于个人和企业如何妥善（或糟糕）应对颠覆的新系列。我们为什么要这样做？嗯，希望这对你来说是显而易见的。"
+  },
+  "c9a94786fba24cc49acbfe12": {
+    "provider": "google",
+    "translated": "训练 LLM-RecSys 混合体以实现具有语义 ID 的可引导记录"
+  },
+  "c9de5e97fe2c2f313a52bbe1": {
+    "provider": "google",
+    "translated": "播客 #21：亚马逊的 Ergo 开放模型、中美差距检查、不断升级的地缘政治以及 2027 年 RSI 预测"
+  },
+  "c9ef6eff2db2123ac5fb6526": {
+    "provider": "google",
+    "translated": "利用石英危机来理解技术颠覆"
+  },
+  "ca477ef901406fc22a00ae33": {
+    "provider": "google",
+    "translated": "构建威胁模型、发现漏洞、验证、分类和修补。"
+  },
+  "cb67ead08631b269728c4c46": {
+    "provider": "google",
+    "translated": "TLA+ 可以检查什么和不能检查什么"
+  },
+  "cbb962ebb7257ad3e6208f8f": {
+    "provider": "google",
+    "translated": "唯心主义困扰着列宁主义体系。"
+  },
+  "cbd9a7d940ac7a747b098ff0": {
+    "provider": "google",
+    "translated": "为什么流行文化正在消亡？"
+  },
+  "cbf88729a4afc1c17aad11d3": {
+    "provider": "google",
+    "translated": "最新开放工件 (#25)：DeepSeek V4.1 Flash 1017、美国制造的型号以及美国和中国的新监管控制"
+  },
+  "cd190450532bbf64fd71dd2d": {
+    "provider": "google",
+    "translated": "这些天我对项目所做的大部分更改都是以 Claude Code 或 Codex 为我打开的 PR 的形式出现的。 PR 是我的工作单元 - 我使用它们将提交捆绑在一起，迭代它们直到某个功能......"
+  },
+  "cd775df489626fdfd23325e8": {
+    "provider": "google",
+    "translated": "人工智能现在正在和我们一起撞到房间里的墙壁吗？"
+  },
+  "cdaa4f2cd0a407e81cdeadc4": {
+    "provider": "google",
+    "translated": "学习使用 Amazon Q CLI、Anthropic MCP 和 tmux 自动执行简单的代理工作流程。"
+  },
+  "ce082d97395e078ef5fba7ce": {
+    "provider": "google",
+    "translated": "我在 ICML 2026 上的主题演讲"
+  },
+  "ce517f6ae939afffcd60e714": {
+    "provider": "google",
+    "translated": "当我听到业界顶尖研究人员说他们认为人工智能在几年内会比他们的工作做得更好时，我常常感到惊讶，而且我真的不知道为什么我对此表示怀疑。"
+  },
+  "ceb57fa09e01f7af439226ee": {
+    "provider": "google",
+    "translated": "#20"
+  },
+  "cf57910daca253f52c82d205": {
+    "provider": "google",
+    "translated": "分布式系统很难测试，因为部分故障与实时流量重叠，并且相同的故障可能在不同的运行中产生不同的执行跟踪。 Unmesh Joshi 描述了确定性模拟如何......"
+  },
+  "d069760931a2595407ed25f9": {
+    "provider": "google",
+    "translated": "大国拥有许多伟大的城市"
+  },
+  "d18b42f3c04001d109ef82ce": {
+    "provider": "google",
+    "translated": "纽约，新网络研讨会，差异测试"
+  },
+  "d3b12adcfe11b98ce94268e9": {
+    "provider": "google",
+    "translated": "为什么战术决策游戏有效"
+  },
+  "d3b217ff20d2496932163726": {
+    "provider": "google",
+    "translated": "对新主要技术 IC 的建议（即我自己的注释）"
+  },
+  "d3f7f072f328ffe2c2c0194b": {
+    "provider": "google",
+    "translated": "从头开始构建人工智能文本检测器"
+  },
+  "d3fe17e69765dfcf1de8d277": {
+    "provider": "google",
+    "translated": "我们将研究三种不同类型的基准，一组用于性能“餐巾纸数学”估计的基线数字计算，一组人工智能模型评估，一组针对汽车轮胎。为了建立我的直觉……"
+  },
+  "d40b258f1034530fb6075fa7": {
+    "provider": "google",
+    "translated": "完成了。 《程序员逻辑》现已推出 1.0 版并已出版。完整公告在这里，官方网站在这里，亚马逊直接链接在这里。如果您获得了该电子书的早期版本，您可以返回到leanpub..."
+  },
+  "d47aee249a531de4f0a11f78": {
+    "provider": "google",
+    "translated": "让事实破坏一个美好的晚宴故事吧。"
+  },
+  "d5aebe4ec657d577fa704998": {
+    "provider": "google",
+    "translated": "包含数据集构建、模型训练、本地部署和 RLVR 的端到端项目"
+  },
+  "d65a443e8bedb78c945085e1": {
+    "provider": "google",
+    "translated": "由于两次婚礼、两次会议（有两次不同的演讲！）以及完成《程序员的逻辑》，7 月的时事通讯更新是零星的。非常感谢所有购买了该副本的人，以及您的……"
+  },
+  "d8d35aabdad2b58b2b1a1b70": {
+    "provider": "google",
+    "translated": "及时工程"
+  },
+  "d8edec8dfadcea58a84087d1": {
+    "provider": "google",
+    "translated": "在旅行义务和最后一次低头完成这本书之间，我没有时间写任何新闻通讯，甚至没有时间查看社交媒体。好消息是《程序员逻辑》应该完成……"
+  },
+  "d956fa79023b16ece8c5a5ae": {
+    "provider": "google",
+    "translated": "使用 MCP、Q 和 tmux 构建每日新闻回顾的新闻代理"
+  },
+  "da02724a9e0ebc95df1b64b1": {
+    "provider": "google",
+    "translated": "自 12 月初以来，人工智能模型已经解决了分析、拓扑、代数几何和数论方面的主要开放问题。人工智能雪崩继续席卷数学的帖子首次出现在 Quanta 上……"
+  },
+  "db45a72bde9fa67f22aa03c0": {
+    "provider": "google",
+    "translated": "现代LLM架构中的组件从何而来以及这些想法如何在研究实验室之间传播"
+  },
+  "dbd352b3e6983dc6463c417c": {
+    "provider": "google",
+    "translated": "为什么优秀的开发人员对代理开发如此谨慎？"
+  },
+  "dc4578b591b2f098f4d50ffd": {
+    "provider": "google",
+    "translated": "导入 AI 476：创造力和 RSI；比中国开放重量模型差；人工智能走向太空"
+  },
+  "dc8c89750252473225caea4f": {
+    "provider": "google",
+    "translated": "我们可以从玻尔兹曼大脑的荒谬中学到什么？"
+  },
+  "dce4bbc3816d2de7f9af06c2": {
+    "provider": "google",
+    "translated": "与 Epoch AI 的 JS Denain 讨论 RSI、中美差距和锯齿状"
+  },
+  "de8ebe1ef1514c84aafa71c5": {
+    "provider": "google",
+    "translated": "编程语言如何影响代币效率和正确性？"
+  },
+  "dec31e7e5a1b821d94ddf1b4": {
+    "provider": "google",
+    "translated": "新论文：迈向人工智能代理可靠性科学"
+  },
+  "df2aabba852a72e842ecdebb": {
+    "provider": "google",
+    "translated": "测试作为数据：确保人工智能生成的代码符合我们的要求"
+  },
+  "df66bce3aec023011bae6009": {
+    "provider": "google",
+    "translated": "人工智能风险需要政府特别干预吗？"
+  },
+  "df7b93f2407264b9557e5c32": {
+    "provider": "google",
+    "translated": "管理咨询并不是情报的薄薄包装"
+  },
+  "e0a973aa9efb3778dab5798c": {
+    "provider": "google",
+    "translated": "这篇被广泛引用的文章（无论如何，我一直看到它被引用）表明动态语言和/或更简洁地表示事物的语言更具令牌效率。似乎被引用得足够多了，LLM……"
+  },
+  "e19d387b998f4145b7ac836f": {
+    "provider": "google",
+    "translated": "新文章，年度 LFP 慈善折扣"
+  },
+  "e1f27e4eacabf5634e68084f": {
+    "provider": "google",
+    "translated": "Alex Garcia 的 dbshare.town 是一个简洁的新平台，用于在 Bluesky 的 AT 协议分布式社交网络上共享 SQLite 数据库。 AT 协议主要用于社交媒体帖子、图像和视频，但是……"
+  },
+  "e294e97b3ee44c0cd13605d3": {
+    "provider": "google",
+    "translated": "非尾随分隔符不会激发欢乐"
+  },
+  "e48b6e53b25c23d0bfbc86f3": {
+    "provider": "google",
+    "translated": "有一种普遍的说法是，微软在史蒂夫·鲍尔默 (Steve Ballmer) 的领导下陷入了困境，后来在萨蒂亚·纳德拉 (Satya Nadella) 的神奇领导下得以拯救。这是有关该主题的每个在线讨论中的主导叙述……"
+  },
+  "e5f8570ffc56ca2390cec082": {
+    "provider": "google",
+    "translated": "另外，一个机器解释学的故事"
+  },
+  "e672383f4ebaf962ab0e3dcb": {
+    "provider": "google",
+    "translated": "你从未听说过的最伟大的建筑师在巴基斯坦"
+  },
+  "e6924f078859c578a5080629": {
+    "provider": "google",
+    "translated": "用于衡量前沿人工智能能力的开放世界评估"
+  },
+  "e6a94329a71a5a4b15f0526d": {
+    "provider": "google",
+    "translated": "程序员逻辑 v0.15，Livecoding"
+  },
+  "e70219f732b3192e503429b9": {
+    "provider": "google",
+    "translated": "堆栈之上：人工智能如何摆脱商品陷阱风险企业锁定"
+  },
+  "e709c6e8c90b476d53ac7b20": {
+    "provider": "google",
+    "translated": "Cedric 与 Gartner 杰出副总裁 Roger Williams 讨论了如何成为一名优秀的顾问、如何实际改进流程以及使用 Goldratt 的思维工具。"
+  },
+  "e742b48b5a0585c689606a45": {
+    "provider": "google",
+    "translated": "我的第一篇关于对立的博客文章现已发布！它被称为“为什么对立”，是一个 2000 字的概述，介绍了确定性模拟测试与形式化方法相比的相对优点（tldr，有一个基本的…"
+  },
+  "e8786bf1fe79103e66a0a4b6": {
+    "provider": "google",
+    "translated": "量化能力-可靠性差距"
+  },
+  "e8a6072152cf78b18f8aadd8": {
+    "provider": "google",
+    "translated": "西方开放模式的反击"
+  },
+  "e9e1d21882db07a708aedc60": {
+    "provider": "google",
+    "translated": "今天早上我第二次出现在 Lenny Rachitsky 的播客上（录制于 11 月 16 日），这是我们四月份谈话的后续。我们讨论了软件工程领域发生的变化……"
+  },
+  "eb721044d9d9d20bdbaf0448": {
+    "provider": "google",
+    "translated": "花过的最好的钱"
+  },
+  "ebd67f98e1b9c8366869f2cc": {
+    "provider": "google",
+    "translated": "关于人工智能偏见的讨论"
+  },
+  "eca9f48acb7767ecbde1ea66": {
+    "provider": "google",
+    "translated": "约翰·施密特的战术决策游戏"
+  },
+  "ecfb0cd20c77c29374c12f5e": {
+    "provider": "google",
+    "translated": "高德拉特思维工具回顾"
+  },
+  "edec1b84b28c1836b5cbef51": {
+    "provider": "google",
+    "translated": "2026年下半年发布的前沿LLM的一个有趣趋势是，他们在视觉推理和创意“设计”方面往往比前辈要好得多。如果您要求这些文本输出模型......"
+  },
+  "ee67ab482c631c2d227077cb": {
+    "provider": "google",
+    "translated": "我曾经想知道为什么我看到的错误比大多数人多得多。我每周很容易观察到数百到数千个错误，但似乎没有任何效果，但与我交谈的大多数人都没有看到这样的情况。很长一段时间…"
+  },
+  "ee9c9ac2ce0a721ac8c89479": {
+    "provider": "google",
+    "translated": "进口 AI 480：自我维持的太空经济；人工智能促进科学进步，Meta 为超级智能打造完美之手"
+  },
+  "ef6668bb301c06fb0166186e": {
+    "provider": "google",
+    "translated": "上周 Claude Code 的发明者 Boris Cherny 提到 Opus 能够使用 TLA+ 1 来查找代码中的竞争条件。现在互联网上的每个人都在谈论形式验证。作为一个长期…"
+  },
+  "efdb2b97222fe98888dd0f64": {
+    "provider": "google",
+    "translated": "AI为量子场论而来，部分解决杨-米尔斯千年难题"
+  },
+  "f0c1496315f6bd9ab24af58b": {
+    "provider": "google",
+    "translated": "《程序员逻辑》现已出版一个月了！为了庆祝，我将在我的博客上免费发布整个第二章“逻辑速成课程”。在这里阅读！"
+  },
+  "f1160f36d0df71cb37b7c997": {
+    "provider": "google",
+    "translated": "数据合约"
+  },
+  "f171d893c3c8bcecbf375b78": {
+    "provider": "google",
+    "translated": "Datasette Lite 是我的 Datasette Python 应用程序的端口，可以使用 WebAssembly 和 Pyodide 直接在浏览器中运行。我已经发布了使用服务工作者完全重写的 Datasette Lite，现在几乎......"
+  },
+  "f1b5f8eca759d409f100d926": {
+    "provider": "google",
+    "translated": "上下文作为基础设施，品味作为配置，验证自治，通过委托进行扩展，闭环。"
+  },
+  "f2496f9cfce0b9824faab049": {
+    "provider": "google",
+    "translated": "统计力学表明，在宇宙的尽头，我们可能是没有实体的大脑。避免这个结论可以提供一个有用的理论衡量标准。这篇文章我们可以从……的荒谬中学到什么"
+  },
+  "f29f719cd532b6c0309f8052": {
+    "provider": "google",
+    "translated": "为什么为美国海军陆战队开发的 TDG 能够加速专业知识的发展？他们是如何做到的，为什么效果这么好？"
+  },
+  "f4168c1cffc4d5d76c15a75b": {
+    "provider": "google",
+    "translated": "随着 Kimi K3.1 Pro、Inkling-Small 和 Amazon Ergo 的发布，（美国）前沿也发生了变化"
+  },
+  "f4684f3283e1183f1d7d5358": {
+    "provider": "google",
+    "translated": "处理图像以生成文本（例如图像字幕和视觉问答）已经研究多年。传统上，此类系统依赖对象检测网络作为视觉编码器来捕获……"
+  },
+  "f482954f65dbd4b1594355f3": {
+    "provider": "google",
+    "translated": "广义视觉语言模型"
+  },
+  "f49adbadf2f955a9d964cf42": {
+    "provider": "google",
+    "translated": "Battle Drones - 一款基于音频的多人即时战略游戏"
+  },
+  "f4aec5f745b7c6382f2655c2": {
+    "provider": "google",
+    "translated": "大语言模型中的幻觉通常是指模型生成不忠实、捏造、不一致或无意义的内容。作为一个术语，幻觉在某种程度上被概括为模型……"
+  },
+  "f6887126cfc89f1be3bbf39f": {
+    "provider": "google",
+    "translated": "片段：12月5日"
+  },
+  "f7ceb2f3f80113c959ac959c": {
+    "provider": "google",
+    "translated": "当软件遇见硬件"
+  },
+  "f98ee116a5358712971b1793": {
+    "provider": "google",
+    "translated": "关于 vulnpocalypse 有很多讨论，我没有太多补充，因为我不是安全人员，但我还没有看到太多关于密切相关的讨论（公平地说，不太严重的问题）......"
+  },
+  "fa747a29a8beab3cd6cf0a79": {
+    "provider": "google",
+    "translated": "今天，消灭天花的代价相当于十几英里的高速公路。但这几乎根本没有发生。"
+  },
+  "fb25e7c891799b35557d7bec": {
+    "provider": "google",
+    "translated": "应对经济衰退"
+  },
+  "fb84cf42d724cd6dc2dbf97e": {
+    "provider": "google",
+    "translated": "LLM对视觉模型有何看法？"
+  },
+  "fbe9e66615c770dc31e4dc27": {
+    "provider": "google",
+    "translated": "汇总评估分数背后的细微差别以及下一步评估的方向。"
+  },
+  "fc9b017bad4f700ea28156ad": {
+    "provider": "google",
+    "translated": "网络、数学和人工智能的差异化加速"
+  },
+  "fcd4052d7bbbadd97da1e4f3": {
+    "provider": "google",
+    "translated": "谁来选择人工智能做什么？"
+  },
+  "fd7f56e8fdf4917f423be773": {
+    "provider": "google",
+    "translated": "LLM的外在幻觉"
+  },
+  "fddb09890579ba95ddac888c": {
+    "provider": "google",
+    "translated": "当你妥善处理干扰时，会是什么样子？"
+  },
+  "fe0b7862f9790b0b12ccd367": {
+    "provider": "google",
+    "translated": "Meta 震撼了开放与封闭的边界"
+  }
+}

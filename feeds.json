@@ -1,0 +1,130 @@
+{
+  "title": "Curated Tier-1 Bilingual Feeds",
+  "target_lang": "zh-CN",
+  "title_format": "bilingual",
+  "translate_excerpt": true,
+  "max_items_per_feed": 15,
+  "max_excerpt_chars": 220,
+  "feeds": [
+    {
+      "slug": "simon-willison",
+      "category": "01_AI与软件工程",
+      "title": "Simon Willison (Entries Only)",
+      "xml_url": "https://simonwillison.net/atom/entries/",
+      "html_url": "https://simonwillison.net/",
+      "translate": true
+    },
+    {
+      "slug": "lil-log",
+      "category": "01_AI与软件工程",
+      "title": "Lil'Log (Lilian Weng)",
+      "xml_url": "https://lilianweng.github.io/index.xml",
+      "html_url": "https://lilianweng.github.io/",
+      "translate": true
+    },
+    {
+      "slug": "eugene-yan",
+      "category": "01_AI与软件工程",
+      "title": "Eugene Yan",
+      "xml_url": "https://eugeneyan.com/rss/",
+      "html_url": "https://eugeneyan.com/",
+      "translate": true
+    },
+    {
+      "slug": "ahead-of-ai",
+      "category": "01_AI与软件工程",
+      "title": "Ahead of AI (Sebastian Raschka)",
+      "xml_url": "https://magazine.sebastianraschka.com/feed",
+      "html_url": "https://magazine.sebastianraschka.com/",
+      "translate": true
+    },
+    {
+      "slug": "interconnects",
+      "category": "01_AI与软件工程",
+      "title": "Interconnects (Nathan Lambert)",
+      "xml_url": "https://www.interconnects.ai/feed",
+      "html_url": "https://www.interconnects.ai/",
+      "translate": true
+    },
+    {
+      "slug": "import-ai",
+      "category": "01_AI与软件工程",
+      "title": "Import AI (Jack Clark)",
+      "xml_url": "https://importai.substack.com/feed",
+      "html_url": "https://importai.substack.com/",
+      "translate": true
+    },
+    {
+      "slug": "martin-fowler",
+      "category": "01_AI与软件工程",
+      "title": "Martin Fowler",
+      "xml_url": "https://martinfowler.com/feed.atom",
+      "html_url": "https://martinfowler.com/",
+      "translate": true
+    },
+    {
+      "slug": "commoncog",
+      "category": "02_跨学科思维与长文",
+      "title": "Commoncog (Cedric Chin)",
+      "xml_url": "https://commoncog.com/rss/",
+      "html_url": "https://commoncog.com/",
+      "translate": true
+    },
+    {
+      "slug": "works-in-progress",
+      "category": "02_跨学科思维与长文",
+      "title": "Works in Progress (Stripe)",
+      "xml_url": "https://worksinprogress.co/rss.xml",
+      "html_url": "https://worksinprogress.co/",
+      "translate": true
+    },
+    {
+      "slug": "quanta-magazine",
+      "category": "02_跨学科思维与长文",
+      "title": "Quanta Magazine",
+      "xml_url": "https://www.quantamagazine.org/feed/",
+      "html_url": "https://www.quantamagazine.org/",
+      "translate": true
+    },
+    {
+      "slug": "dan-luu",
+      "category": "03_反回音室与冷思考",
+      "title": "Dan Luu",
+      "xml_url": "https://danluu.com/atom.xml",
+      "html_url": "https://danluu.com/",
+      "translate": true
+    },
+    {
+      "slug": "normal-tech",
+      "category": "03_反回音室与冷思考",
+      "title": "AI as Normal Technology (Narayanan & Kapoor)",
+      "xml_url": "https://www.normaltech.ai/feed",
+      "html_url": "https://www.normaltech.ai/",
+      "translate": true
+    },
+    {
+      "slug": "hillel-wayne",
+      "category": "03_反回音室与冷思考",
+      "title": "Computer Things (Hillel Wayne)",
+      "xml_url": "https://buttondown.com/hillelwayne/rss",
+      "html_url": "https://buttondown.com/hillelwayne",
+      "translate": true
+    },
+    {
+      "slug": "ruanyifeng",
+      "category": "04_中文高信噪比精选",
+      "title": "阮一峰的网络日志（含科技爱好者周刊）",
+      "xml_url": "https://www.ruanyifeng.com/blog/atom.xml",
+      "html_url": "https://www.ruanyifeng.com/blog/",
+      "translate": false
+    },
+    {
+      "slug": "sv101",
+      "category": "04_中文高信噪比精选",
+      "title": "硅谷101（官方播客RSS）",
+      "xml_url": "https://feeds.fireside.fm/sv101/rss",
+      "html_url": "https://sv101.fireside.fm/",
+      "translate": false
+    }
+  ]
+}
