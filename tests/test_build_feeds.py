@@ -138,12 +138,27 @@ class TestBuildFeeds(unittest.TestCase):
                 },
             ],
         }
-        opml_bytes = bf.build_opml(cfg, "https://star977.github.io/bilingual-rss", dt.datetime(2026, 12, 15, tzinfo=dt.timezone.utc))
+        opml_bytes = bf.build_opml(
+            cfg,
+            "https://star977.github.io/bilingual-rss",
+            dt.datetime(2026, 12, 15, tzinfo=dt.timezone.utc),
+            available_slugs={"a"},
+        )
         root = ET.fromstring(opml_bytes)
         outlines = root.findall(".//outline[@type='rss']")
         self.assertEqual(len(outlines), 2)
         self.assertEqual(outlines[0].attrib["xmlUrl"], "https://star977.github.io/bilingual-rss/feeds/a.xml")
         self.assertEqual(outlines[1].attrib["xmlUrl"], "https://b.example/rss.xml")
+
+        # Missing proxy slug falls back to original xml_url instead of dead 404 link
+        opml_fallback = bf.build_opml(
+            cfg,
+            "https://star977.github.io/bilingual-rss",
+            dt.datetime(2026, 12, 15, tzinfo=dt.timezone.utc),
+            available_slugs=set(),
+        )
+        fb_outlines = ET.fromstring(opml_fallback).findall(".//outline[@type='rss']")
+        self.assertEqual(fb_outlines[0].attrib["xmlUrl"], "https://a.example/feed")
 
 
 if __name__ == "__main__":

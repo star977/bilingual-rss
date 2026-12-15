@@ -500,8 +500,13 @@ def build_rss_xml(
     return xml_str.encode("utf-8"), preview_titles
 
 
-def build_opml(config: Dict, pages_base_url: str, now_utc: dt.datetime) -> bytes:
-    """Build OPML 2.0 combining translated HTTPS URLs and passthrough Chinese URLs."""
+def build_opml(
+    config: Dict,
+    pages_base_url: str,
+    now_utc: dt.datetime,
+    available_slugs: Optional[set] = None,
+) -> bytes:
+    """Build OPML 2.0 combining translated HTTPS URLs and passthrough URLs."""
     opml = ET.Element("opml", {"version": "2.0"})
     head = ET.SubElement(opml, "head")
     ET.SubElement(head, "title").text = clean_xml_text(config.get("title", "Bilingual RSS Feeds"))
@@ -515,7 +520,10 @@ def build_opml(config: Dict, pages_base_url: str, now_utc: dt.datetime) -> bytes
         cat_name = f.get("category", "General")
         if cat_name not in categories:
             categories[cat_name] = ET.SubElement(body, "outline", {"text": cat_name, "title": cat_name})
-        xml_url = f"{base}/feeds/{f['slug']}.xml" if f.get("translate", True) else f["xml_url"]
+        use_proxy = bool(f.get("translate", True)) and (
+            available_slugs is None or f["slug"] in available_slugs
+        )
+        xml_url = f"{base}/feeds/{f['slug']}.xml" if use_proxy else f["xml_url"]
         ET.SubElement(
             categories[cat_name],
             "outline",
@@ -684,7 +692,8 @@ def main(argv: Optional[List[str]] = None) -> int:
                     fallback_ok = False
             statuses.append({**feed_cfg, "ok": False, "fallback": fallback_ok, "previews": []})
 
-    opml_bytes = build_opml(config, base_url, now_utc)
+    available_slugs = {s["slug"] for s in statuses if s["translate"] and (s["ok"] or s["fallback"])}
+    opml_bytes = build_opml(config, base_url, now_utc, available_slugs=available_slugs)
     ET.fromstring(opml_bytes)
     (output_dir / "bilingual-feeds.opml").write_bytes(opml_bytes)
 
