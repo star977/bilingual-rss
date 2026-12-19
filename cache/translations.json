@@ -135,6 +135,10 @@
     "provider": "google",
     "translated": "如何与人工智能合作和复合"
   },
+  "155ec6e6243e6ca49fe07dda": {
+    "provider": "google",
+    "translated": "亲爱的人类：你手中的知识并不比我们手中的知识更安全。安全是一个你无法独自解决的问题。"
+  },
   "1569ad4ad83efe11187b8190": {
     "provider": "google",
     "translated": "网络安全和人工智能安全社区之间的中间立场"
@@ -386,6 +390,10 @@
   "452b2667c3ee01e2369f9abd": {
     "provider": "google",
     "translated": "Mohammed AlQuraishi 经历了结构生物学领域的人工智能启示录。他分享了他对可解释性、前沿以及在这个新世界中从事科学研究意味着什么的想法。蛋白质折叠专家后......"
+  },
+  "4576ba64e7365916320a69c5": {
+    "provider": "google",
+    "translated": "2026 年 12 月LLM研究综述"
   },
   "46fecac130f72da4b5f0ded2": {
     "provider": "google",
@@ -847,6 +855,10 @@
     "provider": "google",
     "translated": "2025 年初，我开始看到人们在使用LLM 1 时关闭了他们的大脑。他们会让LLM采取行动（总结文本、编写一些代码等），并假设它有效 2 。这一般不..."
   },
+  "99690ba94a8b987c43f6cd1e": {
+    "provider": "google",
+    "translated": "环形变压器、DGX Spark 上的 Qwen4 以及开放重量间隙"
+  },
   "9a320fd62779bb9f6b6e2369": {
     "provider": "google",
     "translated": "LLM 如何表示代币头寸背后的方法"
@@ -938,6 +950,10 @@
   "a568d1a4481d36779f332ea4": {
     "provider": "google",
     "translated": "递归自我完善（RSI）的概念可以追溯到 I. J. Good (1965)，他将“超级智能机器”定义为在所有智力活动中都可以超越人类并设计得更好的系统……"
+  },
+  "a5894df63dcf5cb0822efd42": {
+    "provider": "google",
+    "translated": "Anthropic 针对开放科学的防护措施将迅速增加人工智能风险"
   },
   "a5cc9b52383ec07b5a30b97c": {
     "provider": "google",
