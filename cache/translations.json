@@ -23,6 +23,10 @@
     "provider": "google",
     "translated": "LLM，可以用英语和项目 ID 进行交流，并无需检索或工具即可提出建议。"
   },
+  "0317f7bb43b15edcd4e54858": {
+    "provider": "google",
+    "translated": "英格兰城市最奇怪的特征往往归因于对乡村的热爱。但欧洲大部分地区都分享了自己的感受，但并未效仿。"
+  },
   "0434c3c0f7f8351b4efd9a8a": {
     "provider": "google",
     "translated": "“它们应该死了”：雪虫如何在冰冻温度下生存"
@@ -38,6 +42,10 @@
   "054f959a50a5d503e0e914ba": {
     "provider": "google",
     "translated": "自从大约三年前我上一篇关于“Transformer Family”的文章以来，已经提出了许多新的 Transformer 架构改进。在这里，我对 2020 年的帖子进行了重大重构和丰富——重组……"
+  },
+  "065adda402f0bd4d1c93cc57": {
+    "provider": "google",
+    "translated": "分租房帮助数百万美国人获得了机遇。经过几十年的衰落之后，技术和一些巧妙的律师可能会给他们另一次机会。"
   },
   "06abe9bda123c5f8b8877861": {
     "provider": "google",
@@ -142,6 +150,10 @@
   "1569ad4ad83efe11187b8190": {
     "provider": "google",
     "translated": "网络安全和人工智能安全社区之间的中间立场"
+  },
+  "15bf278943344aece4aca4fa": {
+    "provider": "google",
+    "translated": "为什么英国有绿化带？"
   },
   "15cf4a3786e4e89fde2fc69a": {
     "provider": "google",
@@ -491,6 +503,10 @@
     "provider": "google",
     "translated": "来自两个案例研究的早期证据"
   },
+  "59b7e5097313438d1f0022f1": {
+    "provider": "google",
+    "translated": "我们正在寻找编辑"
+  },
   "5a8c567a8b5afd82944e0aa1": {
     "provider": "google",
     "translated": "过去几个月我花了很多时间做一些事情。"
@@ -498,6 +514,10 @@
   "5ad07eb636d8d219c06925f6": {
     "provider": "google",
     "translated": "我的方法和我的疯狂。"
+  },
+  "5cfaae92c691b485099f971e": {
+    "provider": "google",
+    "translated": "Commoncog 的 2026 年是关于意义建构的"
   },
   "5d06ea188ea7e97f7bd52748": {
     "provider": "google",
@@ -586,6 +606,10 @@
   "6af3fe2e245b0918a7ed0ff4": {
     "provider": "google",
     "translated": "LLM研究论文：2026 年列表（1 月至 5 月）"
+  },
+  "6b38abbb243926637db156d4": {
+    "provider": "google",
+    "translated": "正在进行的工作正在招聘。"
   },
   "6b3deb41d2a179223e425b6f": {
     "provider": "google",
@@ -771,6 +795,10 @@
     "provider": "google",
     "translated": "虫盲"
   },
+  "88ec81cd2851f54a6fe4c695": {
+    "provider": "google",
+    "translated": "2026 年 Commoncog 主题回顾：意义建构。事实证明，这对于理解颠覆性以及加速专业知识的发展至关重要。"
+  },
   "892c5415288baf18ee303713": {
     "provider": "google",
     "translated": "在不认识任何单词的情况下，你的代号能有多好？"
@@ -866,6 +894,10 @@
   "9b5ad12f56420eac47d7aa22": {
     "provider": "google",
     "translated": "这是有效的 JSON: { \"a\" : 1 , \"b\" : 2 , \"c\" : 3 } 这是无效的 JSON: { \"a\" : 1 , \"b\" : 2 , \"c\" : 3 , } 区别在于最后一个逗号。 JSON 语法指定逗号可以分隔...的两个成员"
+  },
+  "9b9e3a53544728244519a0b2": {
+    "provider": "google",
+    "translated": "这一结果涉及与著名的“P 与 NP”问题密切相关的问题，颠覆了关于计算问题到底有多难的核心假设。旗舰假说的反驳后……"
   },
   "9be16223ec8f6ab43dd1cd3f": {
     "provider": "google",
@@ -1215,6 +1247,10 @@
     "provider": "google",
     "translated": "克劳德如何为人工智能生成的文本添加水印"
   },
+  "c69a7499782bcb34eab48d43": {
+    "provider": "google",
+    "translated": "美国寄宿公寓的兴衰"
+  },
   "c810ae406d9d3e71342f07c0": {
     "provider": "google",
     "translated": "另外：石英危机根本与石英无关。对于那些想要更好地理解人工智能可能带来的颠覆的人来说，这是一项有意义的练习。"
@@ -1450,6 +1486,10 @@
   "e742b48b5a0585c689606a45": {
     "provider": "google",
     "translated": "我的第一篇关于对立的博客文章现已发布！它被称为“为什么对立”，是一个 2000 字的概述，介绍了确定性模拟测试与形式化方法相比的相对优点（tldr，有一个基本的…"
+  },
+  "e8213148a32a92e25a903924": {
+    "provider": "google",
+    "translated": "旗舰假设的反驳让计算机科学家感到震惊"
   },
   "e8786bf1fe79103e66a0a4b6": {
     "provider": "google",
