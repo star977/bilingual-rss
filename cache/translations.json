@@ -19,6 +19,10 @@
     "provider": "google",
     "translated": "我受邀在 NeurIPS 2026 的机器学习新技术研讨会上发表演讲。"
   },
+  "026927c483ee8acc4b4978cc": {
+    "provider": "google",
+    "translated": "嗨，我是塞巴斯蒂安·拉斯卡。"
+  },
   "0313bcd49aa725221d06f225": {
     "provider": "google",
     "translated": "LLM，可以用英语和项目 ID 进行交流，并无需检索或工具即可提出建议。"
@@ -355,6 +359,10 @@
     "provider": "google",
     "translated": "代理测试流程、LLM 基准测试以及加拉帕戈斯岛代理编码的其他说明"
   },
+  "3b826dd49dbf17ad22c46abd": {
+    "provider": "google",
+    "translated": "我最近是一个读书俱乐部的客人，正在阅读我的书《构建推理模型（从头开始）》。一位读者问我：“还值得学习编码吗？”"
+  },
   "3bc6800d6062cdf1ec8b5254": {
     "provider": "google",
     "translated": "我对开放模型和网络风险的看法是否错误？"
@@ -443,6 +451,10 @@
     "provider": "google",
     "translated": "Cohere 今天早上发布了他们新的 Transcribe 2 系列语音转文本模型 - 两种模型，一种全尺寸和一种“纳米”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮助我构建了一个 Web 应用程序......"
   },
+  "4ec190ab400dacea55150c29": {
+    "provider": "google",
+    "translated": "这是来自瑞诗凯诗 Thoughtworks 未来软件开发静修会的第二批笔记。在一次关于人工智能的对话中，我的对话者观察到，让汽车行驶的速度的极限是……"
+  },
   "4ed833575a59f7d91df892d3": {
     "provider": "google",
     "translated": "我的笔记本电脑上的 Qwen 3.8 27B 也可以解释模型重量"
@@ -506,6 +518,10 @@
   "59b7e5097313438d1f0022f1": {
     "provider": "google",
     "translated": "我们正在寻找编辑"
+  },
+  "5a61cb452902b5ffe3dbf89b": {
+    "provider": "google",
+    "translated": "2026 年 Commoncog 主题回顾：意义建构。事实证明，这对于应对颠覆和加速专业知识的发展至关重要。"
   },
   "5a8c567a8b5afd82944e0aa1": {
     "provider": "google",
@@ -582,6 +598,10 @@
   "6607007ee2281ea33148a627": {
     "provider": "google",
     "translated": "人工智能作为常规技术对失控事件的看法"
+  },
+  "6613fe29786f536309a4b173": {
+    "provider": "google",
+    "translated": "人工智能时代还值得学习编码吗？"
   },
   "670ef7d60dea025c2a6eeb43": {
     "provider": "google",
@@ -727,6 +747,10 @@
     "provider": "google",
     "translated": "开放式LLM的春天之梦：2026 年 1 月至 2 月的 10 个架构"
   },
+  "804e97f1991a13fe585b7752": {
+    "provider": "google",
+    "translated": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 让它们为你工作"
+  },
   "80d0708c8b17fd85c0967d36": {
     "provider": "google",
     "translated": "进口AI 470：对机器没有权利；使用 SPADE 自动生成环境；并使用 Hawkeye 构建更好的 GPU 内核"
@@ -822,6 +846,10 @@
   "8fd28d1b879fd16e3e948ca6": {
     "provider": "google",
     "translated": "埃马纽埃尔·马克龙的悲剧"
+  },
+  "9072d946c74ce8c8927be6b6": {
+    "provider": "google",
+    "translated": "片段：12月21日"
   },
   "924bc3783d5f07cc9f76b2a9": {
     "provider": "google",
@@ -1402,6 +1430,10 @@
   "dbd352b3e6983dc6463c417c": {
     "provider": "google",
     "translated": "为什么优秀的开发人员对代理开发如此谨慎？"
+  },
+  "dbf23e97730a44a90e9bff8b": {
+    "provider": "google",
+    "translated": "Anthropic 今天发布了两款新型号，这可能是他们圣诞节前的最后一次发布。 Claude Sonnet 5.6 和 Claude Opus 5.6 的价格与其前身相同，但似乎在……方面进行了重大升级。"
   },
   "dc4578b591b2f098f4d50ffd": {
     "provider": "google",
