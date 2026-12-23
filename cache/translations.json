@@ -427,6 +427,10 @@
     "provider": "google",
     "translated": "咨询作为人工智能对知识工作影响的测试案例"
   },
+  "49b76f05a3052eb6cbec4347": {
+    "provider": "google",
+    "translated": "今年的视频回顾了数学领域的最大突破，必须跟上大量突破性的人工智能证明。 《数学永远改变的一年》一文首次出现在 Quanta 上……"
+  },
   "4b0a2c4ca6cf4d11bfd28b43": {
     "provider": "google",
     "translated": "进口AI 481：AI分包商；人工智能湿实验室；以及开发过程中的诡计"
@@ -690,6 +694,10 @@
   "74659d873d47a3f9a2de86d3": {
     "provider": "google",
     "translated": "为什么人工智能没有、将来也不会取代软件工程师"
+  },
+  "756a615a528288c495762277": {
+    "provider": "google",
+    "translated": "数学永远改变的一年"
   },
   "777a62127a37f2e2cc5fc45d": {
     "provider": "google",
@@ -1127,6 +1135,10 @@
     "provider": "google",
     "translated": "导入 AI 472：DeepMind 的作弊数学代理；民粹主义人工智能政策；深思熟虑的理论是一个守夜人"
   },
+  "b65feefd1f9be2ea6bbff0e9": {
+    "provider": "google",
+    "translated": "先生，另一个 vivi 编码的 TLA+ 模型检查器出现了 - Andrew Helwer，现在每三天出现一次。 2026 年初，有两个 TLA+ 模型检查器：TLC（与工具捆绑在一起的官方模型）和 Apalache。..."
+  },
   "b67937da9677eb0d712bf3a9": {
     "provider": "google",
     "translated": "现代LLM注意力变体的视觉指南"
@@ -1274,6 +1286,10 @@
   "c51457694ac386b34c2c8e2b": {
     "provider": "google",
     "translated": "克劳德如何为人工智能生成的文本添加水印"
+  },
+  "c543d7300179a23c5ac3ebd2": {
+    "provider": "google",
+    "translated": "我对每个制作 TLA+ 模型检查器的人提出的挑战"
   },
   "c69a7499782bcb34eab48d43": {
     "provider": "google",
